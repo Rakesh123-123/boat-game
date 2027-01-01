@@ -1,0 +1,6 @@
+{
+  "name": "River Dash",
+  "description": "A sunlit 3D boat racing game built with Three.js using flat-colored boxes and cones, featuring four boats racing down a winding alpine river with keyboard and touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
